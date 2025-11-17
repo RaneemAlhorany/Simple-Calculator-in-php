@@ -7,7 +7,7 @@ project (2) :  Simple Calculator
 Goal 
 
     Learn how to:
-       1) How to create <form> in HTML
+       1) How to create <form> in HTML (note : all information about html you can find it in html tutorial)
        2) Difference between GET and POST
        3)  How to receive data using $_GET or $_POST
        4) How to process numbers in PHP
